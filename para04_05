@@ -1,0 +1,26 @@
+**Жирный заголовок**
+
+*обычный заголовок*
+
+- первый 
+- второй
+- третий
+
+1. первый
+2. второй
+3. третий
+
+[Гиперссылка](https://mguu.ru).
+
+![image](https://www.bing.com/images/search?view=detailV2&ccid=T1in3H9D&id=EC9DF58275379B9B7EFC752A30D26AE135132A16&thid=OIP.T1in3H9Dpw_-4zQu4hggjwHaE8&mediaurl=https%3A%2F%2Fth.bing.com%2Fth%2Fid%2FR.4f58a7dc7f43a70ffee3342ee218208f%3Frik%3DFioTNeFq0jAqdQ%26riu%3Dhttp%253a%252f%252fs4.fotokto.ru%252fphoto%252ffull%252f347%252f3476939.jpg%26ehk%3Dak%252fpyL%252bkZz3%252fwaPlMhrf6%252bciNcSqDrZ42PmWT6jpkpw%253d%26risl%3D%26pid%3DImgRaw%26r%3D0&exph=800&expw=1200&q=%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B8+%D0%B1%D0%B5%D0%BB%D0%BA%D0%B8&ck=3A98F2B44C5D9253FA479D324E22FD9F&selectedIndex=0&itb=0&idpp=overlayview&ajaxhist=0&ajaxserp=0&shtc=0&shth=OIP.T1in3H9Dpw_-4zQu4hggjwHaE8&shsc=idp&form=EX0050&shid=7f104bec-7643-4745-b45d-2e26ec0f25a3&shtp=GetUrl&shtk=0JHQtdC70LrQsCDQndCwINCU0LXRgNC10LLQtSDQpNC%2B0YLQviDigJQg0JrQsNGA0YLQuNC90LrQuCDRhNC%2B0YLQvtCz0YDQsNGE0LjQuA%3D%3D&shdk=0J3QsNC50LTQtdC90L4g0LIgQmluZyAoZm90by1yYW0ucnUp&shhk=Z0un3vWNPbcKnMDtNCU%2BiSJcronH1VZjiXST%2BZWEsyk%3D)
+
+
+
+|Первый|Второй|
+|-|-|
+|1|2|
+|3|4|
+
+
+Моя главная формула $x^2+x_1=0$
+$$\sigma\sqrt{\frac{\sum_(i=1)^n(x_1-\overline{x})^2}{n}}$$
